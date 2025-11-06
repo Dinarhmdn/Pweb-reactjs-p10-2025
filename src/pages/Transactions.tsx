@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import api from "../services/api";
-import { Transaction } from "../types";
+import type { Transaction } from "../types";
 import { useNavigate } from "react-router-dom";
 
 export default function Transactions() {

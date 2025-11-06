@@ -1,7 +1,7 @@
 import { useParams, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import api from "../services/api";
-import { Transaction } from "../types";
+import type { Transaction } from "../types";
 
 export default function TransactionDetail() {
   const { id } = useParams();

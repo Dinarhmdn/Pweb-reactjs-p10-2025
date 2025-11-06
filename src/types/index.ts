@@ -10,6 +10,8 @@ export interface Book {
   description?: string;
   publicationYear?: number;
   condition?: string;
+  author?: string;
+  year?: number;
 }
 
 export interface TransactionItem {

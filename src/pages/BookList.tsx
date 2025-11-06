@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import api from "../services/api";
-import { Book } from "../types";
+import type { Book } from "../types";
 import BookCard from "../components/BookCard";
 import { useNavigate } from "react-router-dom";
 
